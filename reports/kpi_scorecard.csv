@@ -1,0 +1,10 @@
+KPI,value,target,status,definition
+Registered users,"5,985",,context,Distinct clean user_id
+GMV (KES),"68,460,613",,context,SUM(amount) of successful transactions with a known amount
+GMV per user (KES),"11,439",,context,GMV / registered users
+Transaction failure rate,9.2%,<= 7.0%,off target,Failed transactions / all transactions
+14-day activation rate,90.3%,>= 90%,on target,Users with a successful txn within 14 days of signup (users with 90+ days of history)
+Day-90 retention,38.6%,>= 45%,off target,Users with a successful txn 61-90 days after signup / users with 90+ days of history
+Early-failure exposure,35.2%,<= 25%,off target,Users with a failed txn in their first 14 days / users with 90+ days of history
+"Active users, Nov 2026",887,,context,Distinct users with a successful txn in Nov 2026
+Missing-amount share,0.85%,<= 1.0%,on target,Transactions with NULL amount after cleaning / all transactions

@@ -1,0 +1,5 @@
+test,effect,p_value,decision at alpha=0.0125
+1 Early failure vs day-90 retention,"-6.2 pp [-8.8, -3.7]",2.4e-06,reject H0
+2 Channel vs day-90 retention,V = 0.26; best Agent referral vs worst Social ads: +32.0 pp,1.9e-89,reject H0
+"3 Turkana vs other counties, failure rate","+10.7 pp [+9.6, +11.8]",1.0e-142,reject H0
+4 Channel vs 90-day GMV per user,epsilon-sq = 0.21,2.5e-278,reject H0

@@ -1,0 +1,4 @@
+scenario,volume,base_gmv_kes_per_year,cautious_gmv_kes_per_year,key_assumption
+A. Halve first-14-day failures,+98 retained users/yr,375000.0,187000.0,Gap in Test 1 is causal; one 30-day window of value per retained user
+B. Turkana failures to national rate,607 fewer failed txns/yr,438000.0,219000.0,Half (cautious: quarter) of the avoided failures complete on retry
+C. Shift 10% of Social ads signups to Agent referral,263 users/yr moved,2305000.0,1152000.0,90-day GMV gap holds after the shift (cautious: half); excludes referral cost

@@ -1,0 +1,89 @@
+{
+  "users": 5985,
+  "gmv": 68460613.0,
+  "failure_rate": 0.09159651344706847,
+  "retention_d90": 0.38646616541353385,
+  "early_failure_share": 0.3518796992481203,
+  "activation_14d": 0.9027568922305764,
+  "ret_early_fail": 0.34615384615384615,
+  "ret_no_early_fail": 0.40835266821345706,
+  "gap_pp": -6.219882205961092,
+  "gap_ci": [
+    -8.773560432963931,
+    -3.6662039789582526
+  ],
+  "p_test1": 2.368273860148427e-06,
+  "odds_ratio": 0.7670454545454546,
+  "mh_gap_pp": -7.127308872602795,
+  "channel_ret": {
+    "Agent referral": 0.5222894881673088,
+    "Organic": 0.44451827242524916,
+    "Social ads": 0.202170188463735,
+    "USSD promo": 0.37390350877192985
+  },
+  "channel_ret_ci": {
+    "Agent referral": [
+      0.4992990004088323,
+      0.5451859234857009
+    ],
+    "Organic": [
+      0.4195856929798277,
+      0.46973337139379506
+    ],
+    "Social ads": [
+      0.18401983376076747,
+      0.2216245275308727
+    ],
+    "USSD promo": [
+      0.3430917737024064,
+      0.4057730955064175
+    ]
+  },
+  "channel_gmv_per_user": {
+    "Agent referral": 19164.0,
+    "Organic": 12937.0,
+    "USSD promo": 6127.0,
+    "Social ads": 4901.0
+  },
+  "channel_users": {
+    "Agent referral": 1817,
+    "Organic": 1505,
+    "USSD promo": 912,
+    "Social ads": 1751
+  },
+  "cramers_v": 0.26306772962932595,
+  "p_test2": 1.8682333655552308e-89,
+  "kw_eps2": 0.21435898813078172,
+  "p_test4": 2.540539109987757e-278,
+  "turkana_fail": 0.18806544754571702,
+  "rest_fail": 0.08089693287769481,
+  "p_test3": 1.0115187549264793e-142,
+  "feature_fail": 0.1457,
+  "smart_fail": 0.0694,
+  "impact": [
+    {
+      "scenario": "A. Halve first-14-day failures",
+      "base": 375000.0,
+      "cautious": 187000.0,
+      "volume": "+98 retained users/yr",
+      "assumption": "Gap in Test 1 is causal; one 30-day window of value per retained user"
+    },
+    {
+      "scenario": "B. Turkana failures to national rate",
+      "base": 438000.0,
+      "cautious": 219000.0,
+      "volume": "607 fewer failed txns/yr",
+      "assumption": "Half (cautious: quarter) of the avoided failures complete on retry"
+    },
+    {
+      "scenario": "C. Shift 10% of Social ads signups to Agent referral",
+      "base": 2305000.0,
+      "cautious": 1152000.0,
+      "volume": "263 users/yr moved",
+      "assumption": "90-day GMV gap holds after the shift (cautious: half); excludes referral cost"
+    }
+  ],
+  "annual_gmv": 74684305.0909091,
+  "gmv_per_retained": 3816.250756593169,
+  "months_obs": 11
+}

@@ -1,0 +1,8 @@
+# regenerated from the seed / by the notebooks
+data/raw/
+data/pesapap.db
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
