@@ -20,7 +20,7 @@ Full write-up: [`reports/executive_summary.md`](reports/executive_summary.md) ·
 
 ## Live dashboard
 
-**Looker Studio:** `PASTE_YOUR_LOOKER_STUDIO_LINK_HERE` (build steps in [`reports/dashboard_steps.md`](reports/dashboard_steps.md); screenshot in `reports/dashboard.png`)
+**Looker Studio:** `https://datastudio.google.com/reporting/64f8327c-c744-4d5d-8204-728efd24af51` (build steps in [`reports/dashboard_steps.md`] screenshot in `reports/dashboard.png`)
 
 ## Tools
 
